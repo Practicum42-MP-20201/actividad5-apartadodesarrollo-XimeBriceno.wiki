@@ -15,6 +15,9 @@ Para encontrar las barreras de las mujeres en STEM se realizó la búsqueda con 
 **4.2 Búsqueda en Scopus**
 
 La palabra stem también hace referencia a “tallo”, por esta razón se excluyó en la búsqueda la palabra clave “stem cell”.
+![Búsqueda Scopus](https://raw.githubusercontent.com/Practicum42-MP-20201/actividad5-apartadodesarrollo-XimeBriceno/master/busquedaStem.JPG)
+
+Figura 1. Búsqueda Scopus
 
 **4.3 Resultados de búsqueda de palabras claves en Scopus**
 
